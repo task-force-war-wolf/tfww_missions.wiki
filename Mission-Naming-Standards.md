@@ -17,6 +17,7 @@
 | ----------- | ----------- |
 | f| Furniture|
 | d| Drongo Map population |
+| a| Alive Map |
 | t| training scripts |
 | 0-3 |the complexity of the base  |
 
