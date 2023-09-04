@@ -35,13 +35,13 @@
 &nbsp;
 
 ### Example
-`183rd_ftx_fd0_mycoolftx.altis`<br>
+`tfww_ftx_fd0_mycoolftx.altis`<br>
 would mean, this is an ftx map with furniture, the map is populated, and no base was built <br>   
 <br>
-`183rd_ftx_0_mycoolftx.altis`<br>
+`tfww_ftx_0_mycoolftx.altis`<br>
 would mean, this is an ftx map and no base was built <br>   
 <br>
-`183rd_ftx_f3_mycoolftx.altis`<br>
+`tfww_ftx_f3_mycoolftx.altis`<br>
 would mean, this is an ftx map with furniture, and mother off all bases was built honestly I have no idea how we could afford it<br>   
 <br>
 <br>
