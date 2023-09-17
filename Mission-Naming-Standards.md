@@ -1,5 +1,5 @@
 ## FIle (what  you save it as)
-`183rd_[mission type]_[options]_[name].map`
+`TFWW_[mission type]_[options]_[name].map`
 
 **Mission types**
 | Code| Description |
